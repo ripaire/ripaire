@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="title description">
+  <title id="title">Younes Ouffa — DevOps, homelab and Android apps</title>
+  <desc id="description">A connected route links three servers in the novelox.net homelab, which uses Traefik, Authentik and GitOps.</desc>
+  <style>
+    text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    }
+    .flow {
+      stroke-dasharray: 9 23;
+      animation: route-flow 12s linear infinite;
+    }
+    .pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: node-pulse 4.8s ease-out infinite;
+    }
+    .second { animation-delay: -3.2s; }
+    .third { animation-delay: -1.6s; }
+    @keyframes route-flow {
+      to { stroke-dashoffset: -320; }
+    }
+    @keyframes node-pulse {
+      0% { transform: scale(0.85); opacity: 0.48; }
+      65%, 100% { transform: scale(1.48); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .flow, .pulse { animation: none; }
+      .pulse { opacity: 0.22; }
+    }
+  </style>
+
+  <rect width="1200" height="360" rx="26" fill="#0d1512"/>
+  <rect x="1" y="1" width="1198" height="358" rx="25" fill="none" stroke="#233a32" stroke-width="2"/>
+
+  <g aria-hidden="true">
+    <path d="M66 54H1134" stroke="#273d35" stroke-width="1.5"/>
+    <path d="M66 54H126" stroke="#14b8a6" stroke-width="4" stroke-linecap="round"/>
+    <path d="M1110 48V60M1122 48V60M1134 48V60" stroke="#54736a" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <text x="62" y="147" font-size="82" font-weight="750" letter-spacing="-3.5" fill="#f1f7f3">Younes Ouffa</text>
+  <text x="66" y="199" font-size="35" font-weight="450" letter-spacing="-0.6" fill="#c0d3ca">DevOps · homelab · Android apps</text>
+
+  <g aria-hidden="true">
+    <path d="M66 265H338C370 265 372 247 404 247H764C796 247 798 265 830 265H1134" fill="none" stroke="#295248" stroke-width="3" stroke-linecap="round"/>
+    <path class="flow" d="M66 265H338C370 265 372 247 404 247H764C796 247 798 265 830 265H1134" fill="none" stroke="#14b8a6" stroke-width="3" stroke-linecap="round"/>
+
+    <g fill="#0d1512" stroke="#14b8a6">
+      <circle class="pulse" cx="187" cy="265" r="17" fill="none" stroke-width="1.5"/>
+      <circle class="pulse second" cx="600" cy="247" r="17" fill="none" stroke-width="1.5"/>
+      <circle class="pulse third" cx="1013" cy="265" r="17" fill="none" stroke-width="1.5"/>
+      <circle cx="187" cy="265" r="12" stroke-width="2.5"/>
+      <circle cx="600" cy="247" r="12" stroke-width="2.5"/>
+      <circle cx="1013" cy="265" r="12" stroke-width="2.5"/>
+    </g>
+    <g fill="#5ed5c4">
+      <circle cx="187" cy="265" r="4.5"/>
+      <circle cx="600" cy="247" r="4.5"/>
+      <circle cx="1013" cy="265" r="4.5"/>
+    </g>
+    <circle cx="66" cy="265" r="3.5" fill="#63877a"/>
+    <circle cx="1134" cy="265" r="3.5" fill="#63877a"/>
+  </g>
+
+  <text class="mono" x="66" y="321" font-size="23" letter-spacing="-0.5"><tspan fill="#5ed5c4" font-weight="600">novelox.net</tspan><tspan fill="#a5bdb3"> — Traefik · Authentik · GitOps</tspan></text>
+  <g>
+    <circle cx="961" cy="314" r="4" fill="#d8b772"/>
+    <text class="mono" x="1134" y="321" text-anchor="end" font-size="20" font-weight="500" letter-spacing="1.5" fill="#a5bdb3">THREE SERVERS</text>
+  </g>
+</svg>

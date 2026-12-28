@@ -1,23 +1,49 @@
-# Younes Ouffa
-**DevOps and application development**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Younes Ouffa — DevOps learner, homelab builder and Android app developer">
+</picture>
 
-Based in Algeria, in my fourth year of learning DevOps and building projects.  
-Looking for my first DevOps role and available for freelance work up to 20 hours a week.
+# I run what I build.
 
-## novelox.net — my three-server homelab
+I'm Younes, based in Algeria and in my fourth year of learning DevOps.  
+I run a three-server homelab at novelox.net and build apps for Android and the web.
 
-I run my services across three servers. Traefik routes incoming traffic, Authentik handles single sign-on, and I deploy changes through GitOps. I keep encrypted backups offsite.
+**Open to work** — looking for a DevOps role and my first freelance clients. Available up to 20 hours a week for freelance work.
 
-[Read the homelab docs](https://docs.novelox.net)
+## Featured projects
 
-## Other projects
+| Project | What it is |
+| :--- | :--- |
+| **[novelox.net homelab](https://docs.novelox.net)** | Three servers with Traefik routing, Authentik SSO, GitOps deployments, monitoring and encrypted offsite backups. [Read the docs](https://docs.novelox.net) |
+| **[Universal Clipboard](https://clip.novelox.net)** | Copy on Android, paste on the web or through a browser extension. Text is encrypted; files stay in your own Google Drive. [Download](https://clip.novelox.net) · [Web app](https://clipboard.novelox.net) |
+| **[Attendance Tracker](https://elmoussalaha.com)** | *Suivi de Présence & Mérite* — a phone-first PWA for Lycée El Moussalaha, with separate teacher and parent portals. [Source](https://github.com/ripaire/ripaire.github.io) |
+| **[floci AWS lab](https://docs.novelox.net/homelab/2026/12/28/floci-aws-emulator.html)** | I deployed a free, self-hosted AWS emulator behind Authentik to practice with S3, DynamoDB, SQS and IAM. [Setup notes](https://docs.novelox.net/homelab/2026/12/28/floci-aws-emulator.html) |
+| **Launchpad / Workers** | A Cloudflare Workers launchpad protected by Authentik, plus other landing pages built on Workers. |
 
-**[Universal Clipboard](https://clip.novelox.net)** — Copy on Android and paste on the web or through a browser extension. Text is encrypted, and files stay in your own Google Drive.
+## What I can do for you
 
-**[Attendance Tracker](https://elmoussalaha.com)** — A progressive web app for tracking attendance at Lycée El Moussalaha. [Source code](https://github.com/ripaire/ripaire.github.io)
+- Troubleshoot and fix a specific Docker, Traefik or CI/CD issue.
+- Set up a self-hosted Vaultwarden password manager.
+- Deploy a self-hosted stack with routing and access controls.
+- Build a CI/CD pipeline for your application.
 
-**Tools** · Linux, Docker, Traefik, Authentik, GitOps, CI/CD, Cloudflare Workers, Kotlin
+[Browse my services on Fiverr](https://www.fiverr.com/younesouffa)
 
----
+## Tools & skills
 
-Hiring for a DevOps role or need help with a project? Reach me on [X](https://x.com/xripaire) or [Fiverr](https://www.fiverr.com/younesouffa). I’m happy to take a short call.
+**Servers & routing** — Linux, Docker, Traefik, k3s basics  
+**Identity & security** — Authentik (SSO/OIDC), Vaultwarden, CrowdSec  
+**Delivery** — GitOps, CI/CD, GitHub Actions  
+**Cloud & edge** — Cloudflare Workers, DNS and Tunnel; AWS practice with floci  
+**Apps** — Kotlin, Android, progressive web apps
+
+## Currently learning
+
+I'm using floci to learn AWS storage, queues and permissions. Outside of tech, I'm learning German.
+
+## Get in touch
+
+[X](https://x.com/xripaire) · [Fiverr](https://www.fiverr.com/younesouffa) · [Homelab docs](https://docs.novelox.net) · [Clipboard](https://clip.novelox.net)
+
+Have a role in mind or a deployment that's giving you trouble? Send me a message. I'm happy to hop on a short call.
